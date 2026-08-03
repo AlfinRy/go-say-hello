@@ -1,3 +1,3 @@
-module github.com/AlfinRy/go-say-hello
+module github.com/AlfinRy/go-say-hello/v2
 
 go 1.26.2
